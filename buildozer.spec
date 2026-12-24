@@ -1,6 +1,6 @@
 [app]
-title = Explorateur Photo 
-package.name = explorateurphoto
+title = View photo 
+package.name = viewphoto
 package.domain = org.example
 
 source.dir = .
